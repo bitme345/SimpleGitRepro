@@ -1,4 +1,4 @@
-Minimal Node.js app to demonstrate zombie processes left after git commands (remote repo) using simple-git 3.22.0
+Minimal Node.js app to demonstrate zombie processes left after git commands (remote repo) using simple-git 3.28.0
 
 ```
 docker build -t simple-git-repro .

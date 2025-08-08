@@ -1,7 +1,7 @@
 {
   "name": "simple-git-repro",
   "version": "1.0.0",
-  "description": "Minimal Node.js app to demonstrate zombie processes left after git commands (remote repo) using simple-git 3.22.0",
+  "description": "Minimal Node.js app to demonstrate zombie processes left after git commands (remote repo) using simple-git 3.28.0",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -9,7 +9,7 @@
     "dev": "ts-node src/index.ts"
   },
   "dependencies": {
-    "simple-git": "^3.22.0"
+    "simple-git": "^3.28.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
